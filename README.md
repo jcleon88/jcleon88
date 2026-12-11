@@ -12,9 +12,9 @@ Telecommunications Engineer with international experience across 5+ countries, n
 
 • Data, BI \& AI: Power BI, SQL, Python, Advanced Excel, KPI Design, Automated \& Generative AI Reporting Workflows.
 
-• Network Performance \& RF: RF Optimization, LTE/UMTS/GSM Performance, RAN Modernization, Coverage \& Capacity Planning (Carrier Aggregation, VoLTE, 4x4 MIMO, 256QAM).
+• Wireless \& RF Performance: RF Optimization, LTE Performance, RAN Modernization, Coverage \& Capacity Planning (Carrier Aggregation, VoLTE, 4x4 MIMO, 256QAM).
 
-• Telecom Platforms \& Vendors: Multi-Vendor Swap Delivery (Ericsson \& Huawei), Atoll, Actix, TEMS, Nemo, QGIS, Mentum Planet, ENM, U2000.
+• Platforms \& Vendors: Multi-Vendor Swap Delivery (Ericsson \& Huawei), Atoll, Actix, TEMS, Nemo, QGIS, Mentum Planet, Ericsson ENM, Huawei OSS.
 
 
 
