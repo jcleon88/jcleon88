@@ -28,7 +28,7 @@ Telecommunications Engineer with international experience across 5+ countries, n
 
 
 
-Based in New York, USA | Authorized to work in the United States (No sponsorship required)
+**Based in New York, USA | Authorized to work in the United States (No sponsorship required)**
 
 
 
