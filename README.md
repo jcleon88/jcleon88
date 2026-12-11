@@ -1,4 +1,4 @@
-# **Johana Leon -** **RF \& RAN Performance Engineer \& AI-Native BI Analyst**
+# **Johana Leon -** **RAN Engineer | AI-Native BI Analyst**
 
 
 
