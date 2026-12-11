@@ -1,4 +1,4 @@
-## **# Johana Leon —** **Telecommunications Engineer \& AI-Native BI Analyst**
+# **Johana Leon —** **Telecommunications Engineer \& AI-Native BI Analyst**
 
 
 
@@ -6,7 +6,7 @@ Telecommunications Engineer with international experience across 5+ countries, n
 
 
 
-### **## Core Competencies \& Tools:**
+## **Core Competencies \& Tools:**
 
 
 
@@ -18,7 +18,7 @@ Telecommunications Engineer with international experience across 5+ countries, n
 
 
 
-### **## Selected Projects \& Impact:**
+## **Selected Projects \& Impact:**
 
 
 
