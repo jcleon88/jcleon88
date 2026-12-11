@@ -1,4 +1,4 @@
-# **Johana Leon —** **Telecommunications Engineer \& AI-Native BI Analyst**
+# **Johana Leon -** **RF \& RAN Performance Engineer \& AI-Native BI Analyst**
 
 
 
